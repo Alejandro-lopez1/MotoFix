@@ -192,10 +192,10 @@ Usuario administrador generado automáticamente:
 
 ```
 Usuario:
-admin
+*****
 
 Contraseña:
-admin123
+********
 ```
 
 ---
@@ -244,28 +244,6 @@ Backend:
 python manage.py test
 ```
 
-Pruebas de carga:
-
-Se utilizaron scripts de **k6** para validar el comportamiento del sistema bajo concurrencia.
-
-Resultados obtenidos:
-
-| Métrica | Resultado |
-|----------|-----------|
-| Usuarios Concurrentes | 50 |
-| Duración | 60 segundos |
-| Requests | 12.084 |
-| Errores | 0 % |
-| Tiempo promedio | 246 ms |
-| p95 | 446 ms |
-
-Durante las pruebas:
-
-- Sin errores HTTP.
-- Sin pérdidas de datos.
-- Sin reinicios de contenedores.
-- PostgreSQL estable.
-- Bajo consumo de CPU y memoria.
 
 ---
 
@@ -291,31 +269,24 @@ Consultar:
 ```
 
 ---
-
 # 📌 Estado del proyecto
 
-## Implementado
+### Implementado
+- Frontend desarrollado con React 19 y Vite.
+- Módulos de gestión desarrollados.
+- API REST con Django REST Framework.
+- Modelos y persistencia con PostgreSQL.
+- Configuración de Docker Compose.
+- Documentación inicial de endpoints.
 
-- Autenticación JWT
-- CRUD Clientes
-- CRUD Motocicletas
-- CRUD Órdenes
-- CRUD Repuestos
-- Cobros
-- Dashboard
-- Docker
-- Responsive
-- API REST
-- Swagger
-- Pruebas de carga
-
-## Pendiente
-
-- Instalación como PWA
-- Deploy en la nube
-- Roles y permisos
-- Reportes PDF
-- Notificaciones
+### Pendiente
+- Recuperar la operatividad del backend.
+- Resolver el acceso al administrador de Django.
+- Verificar endpoints y reglas de negocio.
+- Ejecutar pruebas funcionales y de integración.
+- Evaluar migración progresiva a Java y Spring Boot.
+- Completar instalación PWA.
+- Implementar despliegue en la nube.
 
 ---
 
